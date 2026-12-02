@@ -1,23 +1,23 @@
 {
-  "fetched_at": "2026-12-02T16:15:44Z",
+  "fetched_at": "2026-12-02T16:54:45Z",
   "ref_date": "2026-12-02",
   "partial": false,
   "errors": [],
   "prices": {
     "ETHU": {
-      "close": 10.845,
+      "close": 10.895,
       "date": "2026-12-02"
     },
     "BITX": {
-      "close": 9.4902,
+      "close": 9.5173,
       "date": "2026-12-02"
     },
     "SOLT": {
-      "close": 25.95,
+      "close": 26.11,
       "date": "2026-12-02"
     },
     "MSTU": {
-      "close": 10.4769,
+      "close": 10.3288,
       "date": "2026-12-02"
     }
   }
