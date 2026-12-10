@@ -1,20 +1,20 @@
 {
-  "fetched_at": "2026-12-09T06:22:30Z",
-  "ref_date": "2026-12-08",
+  "fetched_at": "2026-12-10T10:08:14Z",
+  "ref_date": "2026-12-09",
   "partial": false,
   "errors": [],
   "prices": {
     "BITI": {
-      "close": 58.16,
-      "date": "2026-12-08"
+      "close": 54.93,
+      "date": "2026-12-09"
     },
     "ETHD": {
-      "close": 67.39,
-      "date": "2026-12-08"
+      "close": 61.03,
+      "date": "2026-12-09"
     },
     "MSTZ": {
-      "close": 10.1,
-      "date": "2026-12-08"
+      "close": 8.34,
+      "date": "2026-12-09"
     }
   }
 }
